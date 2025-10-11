@@ -6,6 +6,7 @@ This project showcases professional database design, data normalization, and aut
 The database models a real-world retail system with the following entities and relationships:
 
 Entity  --   Description
+
 Customers	- Stores customer personal details and segments
 Products	- Catalog of items sold by GlobalGadget
 Orders	- Links customers with products, order date, and status
@@ -23,22 +24,27 @@ Clustered and nonclustered indexes for performance
 Sample data (seeded into tables)
 
 Folder Description
+
 001-Create-Scripts	- Contains All CREATE TABLE scripts with constraints, indexes, and sample data
 003-Stored-Procedures	- Contains stored procedures, functions, and views used for automation and reporting
 004-Triggers	- Contains Database triggers to manage automatic updates and enforce business rules
 
 Key Features
-🔹 Database Design & Constraints
+
+🔹 Database Design & Constraints:
 Fully normalized tables with primary and foreign keys
 CHECK and DEFAULT constraints to enforce data integrity
 IDENTITY columns for automatic key generation
-🔹 Performance Optimization
+
+🔹 Performance Optimization:
 Clustered and nonclustered indexes on commonly queried columns
 Unique constraints to prevent duplicate transaction IDs
-🔹 Data Automation
+
+🔹 Data Automation:
 AFTER UPDATE triggers that automatically adjust inventory levels when orders are shipped or canceled
 Stored procedures for managing orders, payments, and customers
-🔹 Analytics Support
+
+🔹 Analytics Support:
 SQL views and scalar functions for generating KPIs like:
 Total sales per region
 Top 10 selling products
@@ -47,6 +53,7 @@ Customer purchase history
 
 ER Diagram:
 <img width="703" height="564" alt="image" src="https://github.com/user-attachments/assets/181c0c92-562f-43c4-bfb6-ce2d8a01d8b1" />
+
 
 License
 This project is licensed under the MIT License — you’re free to use, modify, and share it with attribution.
