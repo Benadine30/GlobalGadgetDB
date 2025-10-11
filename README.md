@@ -1,11 +1,11 @@
 # GlobalGadgetDB
-Project Overview
+**Project Overview**
 GlobalGadgetDB is a fully designed SQL database project designed for an E-Commerce company, a large online retailer. This system It demonstrates a complete end-to-end relational database system for managing customers, products, orders, payments, inventory, and logistics.
 
 This project showcases professional database design, data normalization, and automation using constraints, indexes, views, stored procedures, functions, and triggers, all organized in a clean, modular structure.
 The database models a real-world retail system with the following entities and relationships:
 
-Entity  --   Description
+**Entity**  --   **Description**
 
 Customers	- Stores customer personal details and segments
 
@@ -31,28 +31,30 @@ Default values and identity columns
 Clustered and nonclustered indexes for performance
 Sample data (seeded into tables)
 
-Folder Description
+**Folder Description**
 
 001-Create-Scripts	- Contains All CREATE TABLE scripts with constraints, indexes, and sample data
+
 003-Stored-Procedures	- Contains stored procedures, functions, and views used for automation and reporting
+
 004-Triggers	- Contains Database triggers to manage automatic updates and enforce business rules
 
-Key Features
+**Key Features**
 
-🔹 Database Design & Constraints:
+🔹** Database Design & Constraints:**
 Fully normalized tables with primary and foreign keys
 CHECK and DEFAULT constraints to enforce data integrity
 IDENTITY columns for automatic key generation
 
-🔹 Performance Optimization:
+🔹 **Performance Optimization:**
 Clustered and nonclustered indexes on commonly queried columns
 Unique constraints to prevent duplicate transaction IDs
 
-🔹 Data Automation:
+🔹 **Data Automation:**
 AFTER UPDATE triggers that automatically adjust inventory levels when orders are shipped or canceled
 Stored procedures for managing orders, payments, and customers
 
-🔹 Analytics Support:
+🔹 **Analytics Support:**
 SQL views and scalar functions for generating KPIs like:
 Total sales per region
 Top 10 selling products
