@@ -8,13 +8,21 @@ The database models a real-world retail system with the following entities and r
 Entity  --   Description
 
 Customers	- Stores customer personal details and segments
+
 Products	- Catalog of items sold by GlobalGadget
+
 Orders	- Links customers with products, order date, and status
+
 Payments	- Records customer payments, methods, and transactions
+
 Inventory	- Tracks product stock levels per warehouse
+
 Suppliers	- Details suppliers who provide products
+
 Shipping	- Manages deliveries and shipment tracking
+
 UserAccounts- Application users for admin and employees
+
 
 Each table is normalized up to 3NF and includes:
 Primary Keys and Foreign Keys
