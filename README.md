@@ -1,4 +1,4 @@
-# GlobalGadgetDB
+# Database Design and Implementation for GlobalGadgetDB
 **Project Overview**
 
 GlobalGadgetDB is a fully designed SQL database project designed for an E-Commerce company, a large online retailer. This system It demonstrates a complete end-to-end relational database system for managing customers, products, orders, payments, inventory, and logistics.
